@@ -263,7 +263,9 @@ if [[ -n "$BASH_VERSION" ]]; then
     bind -x '"\ew": find_both' # Mapped to Alt+w
 fi
 
-alias wcode="/mnt/c/Users/$USER/AppData/Local/Programs/Microsoft\ VS\ Code/Code.exe"
+wcode() {
+    "/mnt/c/Users/bao4/AppData/Local/Programs/Microsoft VS Code/Code.exe" "$@" </dev/null >/dev/null 2>&1 &!
+}
 alias npp='/mnt/c/Program\ Files/Notepad++/notepad++.exe'
 
 # opencode
