@@ -15,6 +15,9 @@ bindkey '^[[B' history-beginning-search-forward
 bindkey '^[OA' history-beginning-search-backward
 bindkey '^[OB' history-beginning-search-forward
 
+# Delete
+bindkey '^[[3~' delete-char
+
 # ---------- Completion ----------
 # Homebrew (Apple Silicon: /opt/homebrew, Intel: /usr/local); sets PATH and HOMEBREW_PREFIX
 if ! command -v brew >/dev/null 2>&1; then
